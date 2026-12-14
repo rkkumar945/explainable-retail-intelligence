@@ -1,0 +1,141 @@
+{
+  "total_revenue": 680323554.98,
+  "total_cost": 419711463.0,
+  "total_profit": 260612091.98,
+  "overall_margin_pct": 38.31,
+  "total_orders": 498751,
+  "best_month": {
+    "year_month": "2025-07",
+    "month_label": "Jul 2025",
+    "orders": 62387,
+    "active_customers": 31207,
+    "units_sold": 101057.0,
+    "gross_revenue": 100513528.41,
+    "discount_amount": 5731661.65,
+    "return_loss": 6428929.46,
+    "revenue": 88352939.46,
+    "cost": 52993786.0,
+    "profit": 35359153.46,
+    "net_loss": 0.0,
+    "margin_pct": 40.02,
+    "avg_discount_pct": 5.68,
+    "return_rate_pct": 6.86
+  },
+  "worst_month": {
+    "year_month": "2025-01",
+    "month_label": "Jan 2025",
+    "orders": 7591,
+    "active_customers": 5256,
+    "units_sold": 12376.0,
+    "gross_revenue": 12151044.43,
+    "discount_amount": 691752.06,
+    "return_loss": 795068.39,
+    "revenue": 10664224.49,
+    "cost": 6389762.0,
+    "profit": 4274462.49,
+    "net_loss": 0.0,
+    "margin_pct": 40.08,
+    "avg_discount_pct": 5.7,
+    "return_rate_pct": 6.85
+  },
+  "best_week": {
+    "year_week": "2025-W26",
+    "week_start": "2025-06-30 00:00:00",
+    "week_end": "2025-07-06 00:00:00",
+    "orders": 15231,
+    "units_sold": 24590.0,
+    "revenue": 21540358.12,
+    "cost": 12923084.0,
+    "profit": 8617274.12,
+    "net_loss": 0.0,
+    "margin_pct": 40.01,
+    "avg_discount_pct": 5.61,
+    "return_rate_pct": 7.34
+  },
+  "worst_week": {
+    "year_week": "2025-W00",
+    "week_start": "2025-01-01 00:00:00",
+    "week_end": "2025-01-05 00:00:00",
+    "orders": 212,
+    "units_sold": 348.0,
+    "revenue": 284500.4,
+    "cost": 172235.0,
+    "profit": 112265.4,
+    "net_loss": 0.0,
+    "margin_pct": 39.46,
+    "avg_discount_pct": 5.75,
+    "return_rate_pct": 8.96
+  },
+  "best_day": {
+    "order_date": "2025-07-03 00:00:00",
+    "year_month": "2025-07",
+    "orders": 2208,
+    "units_sold": 3592.0,
+    "gross_revenue": 3606235.65,
+    "discount_amount": 193378.45,
+    "return_loss": 202251.92,
+    "revenue": 3210605.33,
+    "cost": 1915932.0,
+    "profit": 1294673.33,
+    "net_loss": 0.0,
+    "margin_pct": 40.32,
+    "return_rate_pct": 7.02
+  },
+  "worst_day": {
+    "order_date": "2025-01-01 00:00:00",
+    "year_month": "2025-01",
+    "orders": 12,
+    "units_sold": 19.0,
+    "gross_revenue": 19966.65,
+    "discount_amount": 987.37,
+    "return_loss": 745.76,
+    "revenue": 18233.52,
+    "cost": 11364.0,
+    "profit": 6869.52,
+    "net_loss": 0.0,
+    "margin_pct": 37.68,
+    "return_rate_pct": 16.67
+  },
+  "loss_making_products_count": 2,
+  "champions_summary": {
+    "count": 13531,
+    "pct_customers": 27.19,
+    "pct_profit": 53.26,
+    "avg_frequency": 19.33,
+    "other_avg_frequency": 6.55,
+    "avg_aov": 1406.21,
+    "other_avg_aov": 1328.65,
+    "avg_return_rate": 6.54,
+    "other_return_rate": 9.79
+  },
+  "recommendations": [
+    {
+      "title_en": "Fix or reprice high-volume loss-making products",
+      "title_hi": "ज्यादा बिकने वाले लेकिन नुकसान देने वाले प्रोडक्ट्स की कीमत सुधारें",
+      "impact_number": "₹8,810,173",
+      "detail_en": "2 high-volume products lost ₹8,810,173 overall. Raising price or cutting discounts on them directly recovers profit.",
+      "detail_hi": "2 ज्यादा बिकने वाले प्रोडक्ट्स पर कुल ₹8,810,173 का नुकसान हुआ। इनकी कीमत बढ़ाने या छूट घटाने से सीधा मुनाफा बढ़ेगा।"
+    },
+    {
+      "title_en": "Cap heavy clearance discounts in weak months",
+      "title_hi": "कमजोर महीनों में भारी छूट (डिस्काउंट) को सीमित करें",
+      "impact_number": "₹10,173,249",
+      "detail_en": "Total discounts cost ₹67,821,659. Trimming excessive discounts by 15% saves ~₹10,173,249 without hurting core demand.",
+      "detail_hi": "कुल छूट पर ₹67,821,659 खर्च हुए। अत्यधिक छूट में 15% कटौती करने से लगभग ₹10,173,249 बच सकते हैं।"
+    },
+    {
+      "title_en": "Reduce COD returns with order confirmation & quality checks",
+      "title_hi": "COD रिटर्न कम करने के लिए ऑर्डर कन्फर्मेशन और क्वालिटी चेक बढ़ाएं",
+      "impact_number": "₹13,678,952",
+      "detail_en": "Returns wiped out ₹54,715,808 in sales. Cutting returns by 25% recovers ~₹13,678,952 in revenue.",
+      "detail_hi": "रिटर्न के कारण ₹54,715,808 की बिक्री का नुकसान हुआ। रिटर्न 25% कम करने से ~₹13,678,952 की कमाई वापस आ सकती है।"
+    },
+    {
+      "title_en": "Win back At-Risk High-Value customers",
+      "title_hi": "खो रहे कीमती (हाई-वैल्यू) ग्राहकों को वापस लाएं",
+      "impact_number": "₹59,176,783",
+      "detail_en": "8,581 high-value customers are At Risk, representing ₹59,176,783 in lifetime value. Targeted retention offers protect this base.",
+      "detail_hi": "8,581 कीमती ग्राहक खतरे में हैं, जिनकी कुल वैल्यू ₹59,176,783 है। इन्हें खास ऑफर देकर रोका जा सकता है।"
+    }
+  ]
+}
