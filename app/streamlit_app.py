@@ -68,6 +68,12 @@ LABELS: Dict[str, Dict[str, str]] = {
 @st.cache_resource
 def get_config_and_engine():
     cfg = load_config("config.yaml")
+    out_dir = Path(cfg.get("paths", {}).get("processed_dir", "data/processed"))
+    waterfall_file = out_dir / "monthly_profit_waterfall.parquet"
+    if not waterfall_file.exists():
+        with st.spinner("Running data pipeline for the first time..."):
+            from src.run_pipeline import main as run_pipeline_main
+            run_pipeline_main()
     engine = ReasonEngine("config.yaml")
     return cfg, engine
 
