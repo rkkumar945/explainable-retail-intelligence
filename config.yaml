@@ -1,0 +1,39 @@
+project:
+  name: "Explainable Retail Intelligence"
+  version: "1.0.0"
+  random_seed: 42
+  n_jobs: 4  # Matches 4-core AMD Ryzen 5 7520U
+
+data:
+  source_type: "synthetic"  # Options: "synthetic", "online_retail_ii", "custom"
+  raw_file_path: "data/raw/retail_orders.parquet"
+  processed_dir: "data/processed"
+  duckdb_path: "data/processed/retail_intel.duckdb"
+  months_to_load: 12  # Supports 1 to 12 months; changing this reruns pipeline on subset
+  chunk_size: 100000
+  assumed_margin: 0.30  # Used when cost_price is missing (profit marked as estimated)
+  currency_symbol: "₹"
+  practical_max_rows_4gb_ram: 1500000  # ~1.5M rows safe ceiling for 4 GB free RAM
+
+synthetic:
+  n_customers: 50000
+  n_orders: 500000
+  n_months: 12
+  start_date: "2025-01-01"
+
+churn:
+  horizon_days: 60  # No purchase in next 60 days = churned (justified from purchase cycle)
+  min_history_days: 60
+  cutoff_date: null  # Auto-selected as max_date - horizon_days if null
+  backtest_cutoffs: 3
+  cost_false_negative: 1200.0  # Cost of missing a churner (lost future margin)
+  cost_false_positive: 150.0   # Cost of retention offer/call
+
+voice:
+  whisper_model: "base"  # "base" or "small" (CPU int8)
+  compute_type: "int8"
+  tts_voice_en: "en-IN-NeerjaNeural"
+  tts_voice_hi: "hi-IN-SwaraNeural"
+
+exports:
+  powerbi_dir: "exports/powerbi"
