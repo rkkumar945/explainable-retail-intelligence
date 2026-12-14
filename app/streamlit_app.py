@@ -1,4 +1,7 @@
 """Phase 7: Explainable Retail Intelligence Streamlit App (English + Hindi)."""
+import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))  # Add project root to sys.path for imports
 from __future__ import annotations
 
 import json
