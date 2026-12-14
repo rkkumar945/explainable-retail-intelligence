@@ -1,0 +1,28 @@
+{
+  "initial_rows": 500500,
+  "clean_rows": 498751,
+  "rows_removed": 1749,
+  "retention_pct": 99.65,
+  "missing_values_before": {
+    "customer_id": 1002
+  },
+  "duplicates_removed": 498,
+  "negative_quantity_removed": 249,
+  "negative_price_removed": 0,
+  "outliers_qty_p999": 5.0,
+  "outliers_price_p999": 3450.07,
+  "date_range": {
+    "min_date": "2025-01-01",
+    "max_date": "2025-12-31",
+    "days": 365
+  },
+  "is_cost_estimated": false,
+  "total_revenue": 680323554.98,
+  "total_cost": 419711463.0,
+  "total_profit": 260612091.98,
+  "fixes_applied": [
+    "Dropped 1002 rows with missing critical fields (['order_id', 'order_date', 'customer_id', 'product_id', 'quantity', 'unit_price']).",
+    "Removed 498 duplicate order-product rows.",
+    "Removed 249 rows with quantity <= 0."
+  ]
+}
