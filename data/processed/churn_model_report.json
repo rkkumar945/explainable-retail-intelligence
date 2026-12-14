@@ -1,0 +1,261 @@
+{
+  "churn_definition": "No purchase in the next 60 days",
+  "purchase_cycle_stats": {
+    "median_gap": 12.0,
+    "p75_gap": 25.0,
+    "p90_gap": 43.0,
+    "mean_gap": 18.5
+  },
+  "train_meta": {
+    "cutoff_date": "2025-09-02",
+    "horizon_end_date": "2025-11-01",
+    "rows": 35049,
+    "churn_rate": 0.3447,
+    "max_feature_date": "2025-09-01"
+  },
+  "test_meta": {
+    "cutoff_date": "2025-11-01",
+    "horizon_end_date": "2025-12-31",
+    "rows": 27717,
+    "churn_rate": 0.3293,
+    "max_feature_date": "2025-10-31"
+  },
+  "leakage_checks": {
+    "train": {
+      "date_overlap_passed": true,
+      "single_feature_auc": {
+        "recency_days": 0.6824,
+        "frequency": 0.5852,
+        "monetary": 0.5632,
+        "total_profit": 0.5536,
+        "avg_order_value": 0.5001,
+        "return_rate": 0.5109,
+        "discount_usage": 0.5806,
+        "avg_days_between_orders": 0.5915,
+        "tenure_days": 0.6639,
+        "orders_last_30d": 0.6418,
+        "orders_last_60d": 0.5329,
+        "spend_trend_ratio": 0.6399
+      },
+      "feature_correlations": {
+        "recency_days": 0.3022,
+        "frequency": -0.1579,
+        "monetary": -0.1091,
+        "total_profit": -0.0907,
+        "avg_order_value": 0.0094,
+        "return_rate": 0.0518,
+        "discount_usage": -0.1181,
+        "avg_days_between_orders": -0.0694,
+        "tenure_days": -0.2673,
+        "orders_last_30d": -0.206,
+        "orders_last_60d": -0.0176,
+        "spend_trend_ratio": -0.0841
+      },
+      "suspicious_features": []
+    },
+    "test": {
+      "date_overlap_passed": true,
+      "single_feature_auc": {
+        "recency_days": 0.839,
+        "frequency": 0.759,
+        "monetary": 0.7184,
+        "total_profit": 0.6971,
+        "avg_order_value": 0.5169,
+        "return_rate": 0.5166,
+        "discount_usage": 0.6493,
+        "avg_days_between_orders": 0.5674,
+        "tenure_days": 0.7327,
+        "orders_last_30d": 0.8411,
+        "orders_last_60d": 0.7743,
+        "spend_trend_ratio": 0.7585
+      },
+      "feature_correlations": {
+        "recency_days": 0.5974,
+        "frequency": -0.4237,
+        "monetary": -0.3485,
+        "total_profit": -0.3164,
+        "avg_order_value": -0.0032,
+        "return_rate": 0.0375,
+        "discount_usage": -0.224,
+        "avg_days_between_orders": 0.1094,
+        "tenure_days": -0.3721,
+        "orders_last_30d": -0.5073,
+        "orders_last_60d": -0.4191,
+        "spend_trend_ratio": -0.1512
+      },
+      "suspicious_features": []
+    }
+  },
+  "best_model": "Random Forest",
+  "optimal_threshold": 0.19,
+  "models": {
+    "Dummy (Everyone Stays)": {
+      "threshold": 0.5,
+      "accuracy": 0.6707,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5,
+      "pr_auc": 0.3293,
+      "confusion_matrix": {
+        "tn": 18591,
+        "fp": 0,
+        "fn": 9126,
+        "tp": 0
+      },
+      "calibration_curve": {
+        "mean_predicted_prob": [
+          0.0
+        ],
+        "fraction_of_positives": [
+          0.3293
+        ]
+      },
+      "cv_roc_auc_mean": 0.5,
+      "optimal_business_cost": 10951200.0
+    },
+    "Logistic Regression": {
+      "threshold": 0.17,
+      "accuracy": 0.6571,
+      "precision": 0.4893,
+      "recall": 0.9404,
+      "f1": 0.6436,
+      "roc_auc": 0.8638,
+      "pr_auc": 0.7472,
+      "confusion_matrix": {
+        "tn": 9632,
+        "fp": 8959,
+        "fn": 544,
+        "tp": 8582
+      },
+      "calibration_curve": {
+        "mean_predicted_prob": [
+          0.0901,
+          0.1209,
+          0.1527,
+          0.2008,
+          0.2787,
+          0.3876,
+          0.5253,
+          0.7144
+        ],
+        "fraction_of_positives": [
+          0.0329,
+          0.0485,
+          0.0849,
+          0.1622,
+          0.3227,
+          0.4597,
+          0.6712,
+          0.8519
+        ]
+      },
+      "cv_roc_auc_mean": 0.655,
+      "optimal_business_cost": 1996650.0
+    },
+    "Random Forest": {
+      "threshold": 0.19,
+      "accuracy": 0.6997,
+      "precision": 0.5241,
+      "recall": 0.9558,
+      "f1": 0.677,
+      "roc_auc": 0.8738,
+      "pr_auc": 0.771,
+      "confusion_matrix": {
+        "tn": 10670,
+        "fp": 7921,
+        "fn": 403,
+        "tp": 8723
+      },
+      "calibration_curve": {
+        "mean_predicted_prob": [
+          0.0664,
+          0.0959,
+          0.1398,
+          0.2302,
+          0.3538,
+          0.4408,
+          0.5425,
+          0.7266
+        ],
+        "fraction_of_positives": [
+          0.017,
+          0.026,
+          0.0534,
+          0.2052,
+          0.3609,
+          0.4482,
+          0.6778,
+          0.8456
+        ]
+      },
+      "cv_roc_auc_mean": 0.7158,
+      "optimal_business_cost": 1671750.0
+    },
+    "LightGBM": {
+      "threshold": 0.13,
+      "accuracy": 0.6833,
+      "precision": 0.5101,
+      "recall": 0.9682,
+      "f1": 0.6682,
+      "roc_auc": 0.872,
+      "pr_auc": 0.7626,
+      "confusion_matrix": {
+        "tn": 10104,
+        "fp": 8487,
+        "fn": 290,
+        "tp": 8836
+      },
+      "calibration_curve": {
+        "mean_predicted_prob": [
+          0.0174,
+          0.0455,
+          0.0913,
+          0.1914,
+          0.3372,
+          0.4489,
+          0.5634,
+          0.7464
+        ],
+        "fraction_of_positives": [
+          0.0121,
+          0.0188,
+          0.0528,
+          0.2141,
+          0.3863,
+          0.4658,
+          0.6409,
+          0.8433
+        ]
+      },
+      "cv_roc_auc_mean": 0.7103,
+      "optimal_business_cost": 1621050.0
+    }
+  },
+  "backtest_stability": [
+    {
+      "cutoff_date": "2025-11-01",
+      "rows": 27717,
+      "churn_rate": 0.3293,
+      "roc_auc": 0.8737,
+      "pr_auc": 0.7709,
+      "f1": 0.6768
+    },
+    {
+      "cutoff_date": "2025-10-02",
+      "rows": 31602,
+      "churn_rate": 0.3559,
+      "roc_auc": 0.8038,
+      "pr_auc": 0.7031,
+      "f1": 0.6047
+    },
+    {
+      "cutoff_date": "2025-09-02",
+      "rows": 35049,
+      "churn_rate": 0.3447,
+      "roc_auc": 0.8391,
+      "pr_auc": 0.7583,
+      "f1": 0.5707
+    }
+  ]
+}
